@@ -12,12 +12,12 @@
 
 Структура проекта:
 
-├── data/
-│   ├── train.csv
-│   ├── test.csv
-│   └── events.csv
-├── requirements.txt
-├── lead_prioritization_challenge.ipynb
-└── README.md
+- `data/`
+  - `train.csv` — обучающая выборка
+  - `test.csv` — тестовая выборка
+  - `events.csv` — история событий
+- `lead_prioritization_challenge.ipynb` — основной ноутбук
+- `requirements.txt` — зависимости проекта
+- `README.md`
 
 Все отсутсвующие необходимые зависимости устанавливаются при помощи requirements.txt
